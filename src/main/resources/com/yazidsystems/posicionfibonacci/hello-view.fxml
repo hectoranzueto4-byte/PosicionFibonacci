@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.yazidsystems.posicionfibonacci.controller.MainController">
+   <children>
+      <TextField fx:id="txtNumero" layoutX="226.0" layoutY="104.0" />
+      <Label layoutX="246.0" layoutY="62.0" prefHeight="17.0" prefWidth="108.0" text="Ingresar posicion" />
+      <Label fx:id="lblResultado" layoutX="152.0" layoutY="278.0" prefHeight="70.0" prefWidth="296.0" text="valor en la posicion en la secuencia fibonacci" />
+      <Button layoutX="272.0" layoutY="200.0" mnemonicParsing="false" onAction="#OnCalcular" text="calcular" />
+      <Label layoutX="129.0" layoutY="22.0" prefHeight="27.0" prefWidth="343.0" text="calcular la posicion en secuencia fibonacci">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
